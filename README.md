@@ -1,16 +1,51 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+### 🎨 Pixel-Perfect UI
+- Matches the provided PDF design exactly  
+- Custom iPhone-style status bar (time, wifi, signal, battery with 80%)  
+- Rounded mobile container & clean spacing  
+- Smooth animations using Framer Motion  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 📊 Functional Screens
+- **Home:** List of forex pairs (PriceCard components)  
+- **Trade:** Live chart placeholder  
+- **History:** Trade history page  
+- **Profile:** Basic profile details  
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🔍 Filter (Bottom Sheet Modal)
+- All  
+- Gainers  
+- Losers  
+- Favourites  
+- Smooth slide-up animation  
+
+### 🍔 Hamburger Side Menu (Left Drawer)
+- Smooth slide-in animation  
+- Overlay blur  
+- Menu items: Home, Account, Settings, Support, Logout  
+- Drawer width stays inside the mobile container (393px)  
+
+### 📱 Bottom Navigation (iPhone-style)
+- Neon green active indicator  
+- Underline animation  
+- Centered white home indicator bar  
+- Merged look with main container  
+
+---
+
+## 🧩 Tech Stack
+
+- **React.js**
+- **Tailwind CSS**
+- **Framer Motion**
+- **Lucide Icons**
+- **React Country Flag**
+- **Vite / Create React App** (whichever you used)
+
+---
+
